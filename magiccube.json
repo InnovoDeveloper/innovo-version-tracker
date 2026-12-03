@@ -1,7 +1,7 @@
 {
   "metadata": {
     "description": "Innovo Software Version Tracking",
-    "last_updated": "2026-12-02T12:00:00Z"
+    "last_updated": "2026-12-02T18:00:00Z"
   },
   "devices": {
     "mcdj": {
@@ -145,7 +145,6 @@
           "approved_version_min_patch": 141,
           "approved_version_min_schema": 102,
           "requires_zwave_schema": 52,
-          "required_python": "3.14.5",
           "dietpi_id": null,
           "download_url": null,
           "requires_reboot": true,
@@ -257,7 +256,6 @@
           "approved_version_min_patch": 141,
           "approved_version_min_schema": 102,
           "requires_zwave_schema": 52,
-          "required_python": "3.14.5",
           "dietpi_id": null,
           "download_url": null,
           "requires_reboot": true,
