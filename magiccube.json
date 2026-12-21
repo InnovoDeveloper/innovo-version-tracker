@@ -20,15 +20,15 @@
           "update_method": "dietpi"
         },
         {
-          "id": "raspotify",
-          "name": "Spotify Connect",
-          "repo": "dtcooper/raspotify",
-          "current_version": "0.8.0",
-          "approved_version": "0.8.0",
-          "dietpi_id": 167,
+          "id": "spoton",
+          "name": "Spotify (SpotOn)",
+          "repo": "stiefenm/spoton",
+          "current_version": "4.2.0",
+          "approved_version": "4.2.0",
+          "dietpi_id": null,
           "download_url": null,
           "requires_reboot": false,
-          "update_method": "dietpi"
+          "update_method": "custom"
         },
         {
           "id": "shairport-sync",
@@ -188,6 +188,17 @@
           "runtime_sha256": "b4d956ee1674fcd11e6a8fe48efc2ecd6547e196e16a65d1e1e8d43aeb2a4166",
           "requires_reboot": false,
           "update_method": "custom"
+        },
+        {
+          "id": "spoton",
+          "name": "Spotify (SpotOn)",
+          "repo": "stiefenm/spoton",
+          "current_version": "4.2.0",
+          "approved_version": "4.2.0",
+          "dietpi_id": null,
+          "download_url": null,
+          "requires_reboot": false,
+          "update_method": "custom"
         }
       ]
     },
@@ -273,15 +284,15 @@
           "update_method": "dietpi"
         },
         {
-          "id": "raspotify",
-          "name": "Spotify Connect",
-          "repo": "dtcooper/raspotify",
-          "current_version": "0.8.0",
-          "approved_version": "0.8.0",
-          "dietpi_id": 167,
+          "id": "spoton",
+          "name": "Spotify (SpotOn)",
+          "repo": "stiefenm/spoton",
+          "current_version": "4.2.0",
+          "approved_version": "4.2.0",
+          "dietpi_id": null,
           "download_url": null,
           "requires_reboot": false,
-          "update_method": "dietpi"
+          "update_method": "custom"
         },
         {
           "id": "shairport-sync",
@@ -346,17 +357,6 @@
           "current_version": "2.0.0-1584",
           "approved_version": "2.0.0-1584",
           "dietpi_id": 36,
-          "download_url": null,
-          "requires_reboot": false,
-          "update_method": "dietpi"
-        },
-        {
-          "id": "raspotify",
-          "name": "Spotify Connect",
-          "repo": "dtcooper/raspotify",
-          "current_version": "0.8.0",
-          "approved_version": "0.8.0",
-          "dietpi_id": 167,
           "download_url": null,
           "requires_reboot": false,
           "update_method": "dietpi"
