@@ -1,7 +1,7 @@
 {
   "metadata": {
     "description": "Innovo Software Version Tracking",
-    "last_updated": "2026-12-31T05:23:29Z"
+    "last_updated": "2026-12-31T05:31:16Z"
   },
   "devices": {
     "mcdj": {
@@ -12,8 +12,8 @@
           "id": "squeezelite",
           "name": "Music Player",
           "repo": "ralph-irving/squeezelite",
-          "current_version": "2.0.0-1584",
-          "approved_version": "2.0.0-1584",
+          "current_version": "2.0.0-1612",
+          "approved_version": "2.0.0-1612",
           "dietpi_id": 36,
           "download_url": null,
           "requires_reboot": false,
@@ -287,8 +287,8 @@
           "id": "squeezelite",
           "name": "Music Player",
           "repo": "ralph-irving/squeezelite",
-          "current_version": "2.0.0-1584",
-          "approved_version": "2.0.0-1584",
+          "current_version": "2.0.0-1612",
+          "approved_version": "2.0.0-1612",
           "dietpi_id": 36,
           "download_url": null,
           "requires_reboot": false,
@@ -376,8 +376,8 @@
           "id": "squeezelite",
           "name": "Music Player",
           "repo": "ralph-irving/squeezelite",
-          "current_version": "2.0.0-1584",
-          "approved_version": "2.0.0-1584",
+          "current_version": "2.0.0-1612",
+          "approved_version": "2.0.0-1612",
           "dietpi_id": 36,
           "download_url": null,
           "requires_reboot": false,
