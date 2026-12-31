@@ -1,7 +1,7 @@
 {
   "metadata": {
     "description": "Innovo Software Version Tracking",
-    "last_updated": "2026-12-02T18:00:00Z"
+    "last_updated": "2026-12-31T05:23:29Z"
   },
   "devices": {
     "mcdj": {
@@ -102,7 +102,7 @@
           "current_version": "11.9.1",
           "approved_version": "11.9.1",
           "approved_version_snap": "11.8.2",
-          "approved_version_snap_gated": "11.26.2",
+          "approved_version_snap_gated": "11.28.1",
           "approved_version_snap_min_patch": 131,
           "dietpi_id": null,
           "download_url": null,
@@ -139,8 +139,8 @@
           "id": "dietpi",
           "name": "DietPi OS",
           "repo": "MichaIng/DietPi",
-          "current_version": "10.9.3",
-          "approved_version": "10.9.3",
+          "current_version": "10.10.2",
+          "approved_version": "10.10.2",
           "dietpi_id": null,
           "download_url": null,
           "requires_reboot": true,
@@ -152,7 +152,7 @@
           "repo": "home-assistant/core",
           "current_version": "2026.5.4",
           "approved_version": "2026.5.4",
-          "approved_version_gated": "2026.12.2",
+          "approved_version_gated": "2026.12.4",
           "approved_version_min_patch": 141,
           "approved_version_min_schema": 102,
           "requires_zwave_schema": 52,
@@ -224,7 +224,7 @@
           "current_version": "11.9.1",
           "approved_version": "11.9.1",
           "approved_version_snap": "11.8.2",
-          "approved_version_snap_gated": "11.26.2",
+          "approved_version_snap_gated": "11.28.1",
           "approved_version_snap_min_patch": 131,
           "dietpi_id": null,
           "download_url": null,
@@ -261,8 +261,8 @@
           "id": "dietpi",
           "name": "DietPi OS",
           "repo": "MichaIng/DietPi",
-          "current_version": "10.9.3",
-          "approved_version": "10.9.3",
+          "current_version": "10.10.2",
+          "approved_version": "10.10.2",
           "dietpi_id": null,
           "download_url": null,
           "requires_reboot": true,
@@ -274,7 +274,7 @@
           "repo": "home-assistant/core",
           "current_version": "2026.5.4",
           "approved_version": "2026.5.4",
-          "approved_version_gated": "2026.12.2",
+          "approved_version_gated": "2026.12.4",
           "approved_version_min_patch": 141,
           "approved_version_min_schema": 102,
           "requires_zwave_schema": 52,
