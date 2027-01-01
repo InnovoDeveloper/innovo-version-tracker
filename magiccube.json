@@ -158,7 +158,7 @@
           "requires_zwave_schema": 52,
           "dietpi_id": null,
           "download_url": null,
-          "requires_reboot": true,
+          "requires_reboot": false,
           "update_method": "ha-upgrade"
         },
         {
@@ -280,7 +280,7 @@
           "requires_zwave_schema": 52,
           "dietpi_id": null,
           "download_url": null,
-          "requires_reboot": true,
+          "requires_reboot": false,
           "update_method": "ha-upgrade"
         },
         {
